@@ -311,6 +311,17 @@ html, body {
 #intro .try button:hover { color: var(--ember); border-bottom-color: var(--ember); }
 #intro .try button:focus-visible { outline: 1px solid var(--ember); outline-offset: 3px; }
 
+#intro .by {
+  margin: 10px 0 0;
+  font: 11px/1.9 var(--mono);
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+#intro .by a { color: inherit; text-decoration: none; border-bottom: 1px solid #3a4152; }
+#intro .by a:hover { color: var(--ember); border-bottom-color: var(--ember); }
+#intro .by a:focus-visible { outline: 1px solid var(--ember); outline-offset: 3px; }
+
 /* ---------------------------------------------------------------- the plate caption */
 
 #caption {
