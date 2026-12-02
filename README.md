@@ -106,3 +106,7 @@ This project is MIT, see [`LICENSE`](LICENSE)
 `public/vendor/p5.min.js` is p5.js v1.11.2, © the p5.js contributors, under the
 LGPL-2.1, and is not covered by that MIT licence. Its full licence text and the
 reason it is vendored are in [`public/vendor/`](public/vendor/)
+
+---
+
+A [personal project](https://ramyaventures.in/projects/commit-constellation) of [Harsh Bajpai](https://ramyaventures.in/people/harsh), co-founder of [Ramya Ventures Private Limited](https://ramyaventures.in).
